@@ -1,4 +1,16 @@
 {
-  "D28E-544C-A827-8D5A": "2027-12-31 23:59:59",
-  "79FA-266C-825B-164F": "2027-12-31 23:59:59"
+  "licenses": [
+    {
+      "hwid": "D28E-544C-A827-8D5A",
+      "status": "active",
+      "type": "timed",
+      "expiry": "2027-12-31"
+    },
+    {
+      "hwid": "79FA-266C-825B-164F",
+      "status": "active",
+      "type": "timed",
+      "expiry": "2027-12-31"
+    }
+  ]
 }
